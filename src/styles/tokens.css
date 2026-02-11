@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap");
+
+:root {
+  --bg-overlay: rgba(3, 9, 18, 0.7);
+  --panel-main: rgba(10, 18, 30, 0.68);
+  --panel-sub: rgba(14, 24, 38, 0.62);
+  --panel-stroke: rgba(132, 199, 255, 0.28);
+  --text-main: #f5f9ff;
+  --text-sub: #d6e3f4;
+  --text-dim: #9fb0c5;
+  --accent: #76d6ff;
+  --accent-strong: #35b7ff;
+  --danger: #ff6f7e;
+  --line: rgba(255, 255, 255, 0.18);
+  --glow-soft: 0 0 18px rgba(53, 183, 255, 0.22);
+  --bg-shadow: 0 18px 30px rgba(3, 12, 24, 0.35);
+  --radius-m: 14px;
+  --radius-l: 18px;
+}
